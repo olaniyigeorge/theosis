@@ -59,14 +59,23 @@ class DatabaseManager:
 
     @staticmethod
     def _register_pgvector(dbapi_connection, _connection_record) -> None:
-        dbapi_connection.run_async(register_vector)
+        async def register_if_available(connection):
+            if await connection.fetchval("SELECT EXISTS (SELECT 1 FROM pg_extension WHERE extname='vector')"):
+                await register_vector(connection)
+        dbapi_connection.run_async(register_if_available)
 
     async def create_tables(self) -> None:
         if self.engine is None:
             raise RuntimeError("Database not initialized")
 
         async with self.engine.begin() as connection:
-            await connection.run_sync(Base.metadata.create_all)
+            tables = None
+            if connection.dialect.name == "postgresql":
+                result = await connection.exec_driver_sql("SELECT 1 FROM pg_extension WHERE extname='vector'")
+                if not result.scalar():
+                    tables = [t for t in Base.metadata.sorted_tables if not t.name.startswith("embeddings_")]
+                    logger.warning("pgvector unavailable; skipping embedding tables")
+            await connection.run_sync(Base.metadata.create_all, tables=tables)
 
     async def close(self) -> None:
         if self.engine is not None:
