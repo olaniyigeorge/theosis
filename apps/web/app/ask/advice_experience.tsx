@@ -6,25 +6,14 @@ import {
   QUERY_MAX_LENGTH,
   QUERY_MIN_LENGTH,
   requestScriptureAdvice,
-} from "@/lib/theosis/api";
+} from "./api";
 import {
   ScriptureAdviceError,
   type AdviceExchange,
   type ScriptureCitation,
-} from "@/lib/theosis/types";
-import Link from "next/link";
-import { ThinkingOrb } from 'thinking-orbs';
-
-type OrbState = "searching" | "connecting" | "composing";
-
-// Visual pace-setter matching the backend's grounding pipeline
-const STAGES: { label: string; orbState: OrbState }[] = [
-  { label: "Searching Scripture for relevant passages", orbState: "searching" },
-  { label: "Verifying references against canonical text", orbState: "connecting" },
-  { label: "Composing grounded counsel", orbState: "composing" },
-];
-
-const STAGE_DURATION_MS = 1400;
+} from "./types";
+import { Frame } from "../discovery/frame";
+import { ThinkingOrb } from "thinking-orbs";
 
 const SUGGESTIONS = [
   "How do I forgive someone who hasn't asked for it?",
@@ -39,15 +28,14 @@ export default function AdviceExperience() {
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
-  const [activeStage, setActiveStage] = useState(0);
+  const input = useRef<HTMLTextAreaElement>(null);
+  const answers = useRef<HTMLDivElement>(null);
   const [exchanges, setExchanges] = useState<AdviceExchange[]>([]);
 
-  const stageTimer = useRef<ReturnType<typeof setInterval> | null>(null);
   const abortRef = useRef<AbortController | null>(null);
 
   useEffect(() => {
     return () => {
-      if (stageTimer.current) clearInterval(stageTimer.current);
       abortRef.current?.abort();
     };
   }, []);
@@ -66,18 +54,14 @@ export default function AdviceExperience() {
     const askedQuery = query.trim();
     setStatus("loading");
     setErrorMessage(null);
-    setActiveStage(0);
-
-    if (stageTimer.current) clearInterval(stageTimer.current);
-    stageTimer.current = setInterval(() => {
-      setActiveStage((s) => (s < STAGES.length - 1 ? s + 1 : s));
-    }, STAGE_DURATION_MS);
-
     const controller = new AbortController();
     abortRef.current = controller;
 
     try {
-      const response = await requestScriptureAdvice(askedQuery, controller.signal);
+      const response = await requestScriptureAdvice(
+        askedQuery,
+        controller.signal,
+      );
       const exchange: AdviceExchange = {
         id: `${Date.now()}`,
         query: askedQuery,
@@ -86,6 +70,7 @@ export default function AdviceExperience() {
       };
       setExchanges((prev) => [exchange, ...prev]);
       setQuery("");
+      requestAnimationFrame(() => answers.current?.focus());
       setStatus("idle");
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") return;
@@ -95,135 +80,103 @@ export default function AdviceExperience() {
           : "Something went wrong. Try again.";
       setErrorMessage(message);
       setStatus("error");
-    } finally {
-      if (stageTimer.current) clearInterval(stageTimer.current);
     }
   }
 
-  function handleRetry() {
-    setStatus("idle");
-    setErrorMessage(null);
-  }
-
-  function handleSelectSuggestion(text: string) {
-    if (status === "loading") return;
-    setQuery(text);
-  }
-
   return (
-    <div className={styles.page}>
-      <div className={styles.wrap}>
-        <nav className="flex items-center gap-1.5 text-xs tracking-tight">
-          <Link
-            href="/"
-            className={`${styles.eyebrow} hover:text-foreground transition-colors duration-150`}
-          >
-            Theosis
-          </Link>
-          <span className="text-muted-foreground/40 select-none"> | </span>
-          <span className={styles.eyebrow}>Scripture Counsel</span>
-        </nav>
-
-        <h1 className={styles.title}>Bring it to the text.</h1>
-        <p className={styles.subtitle}>
-          Ask a real question. What comes back is composed strictly from
-          Scripture verified against live canonical sources — unverified references are discarded.
-        </p>
-
+    <Frame active="Ask">
+      <section className={styles.page}>
+        <div className="reveal">
+          <div className="kicker">✦　Ask Scripture</div>
+          <h1>
+            What are you
+            <br />
+            <em>carrying?</em>
+          </h1>
+          <p>
+            Bring a question from your life. Read a reflection alongside the
+            passages it draws from.
+          </p>
+        </div>
         <form className={styles.form} onSubmit={handleSubmit}>
-          <label className={styles.formLabel} htmlFor="advice-query">
-            What are you carrying?
-          </label>
-          <textarea
-            id="advice-query"
-            className={styles.textarea}
-            placeholder="How do I navigate uncertainty without losing hope?"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            disabled={status === "loading"}
-          />
-
-          <div className={styles.suggestionsGroup}>
-            {SUGGESTIONS.map((suggestion) => (
-              <button
-                key={suggestion}
-                type="button"
-                className={styles.suggestionPill}
-                onClick={() => handleSelectSuggestion(suggestion)}
-                disabled={status === "loading"}
-              >
-                {suggestion}
+          <div className={styles.composer}>
+            <textarea
+              aria-label="Your question"
+              ref={input}
+              placeholder="How do I hold on to hope while I wait?"
+              rows={4}
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              disabled={status === "loading"}
+              aria-invalid={overLimit}
+            />
+            <div className={styles.actions}>
+              <span className={overLimit ? styles.limit : undefined}>
+                {trimmedLength} / {QUERY_MAX_LENGTH}
+              </span>
+              <button disabled={!canSubmit} type="submit">
+                {status === "loading" ? "Seeking…" : "Ask Scripture　↑"}
               </button>
-            ))}
+            </div>
           </div>
-
-          <div className={styles.formFooter}>
-            <span
-              className={`${styles.counter} ${overLimit ? styles.overLimit : ""}`}
-            >
-              {trimmedLength}/{QUERY_MAX_LENGTH}
-            </span>
-            <button type="submit" className={styles.submit} disabled={!canSubmit}>
-              {status === "loading" ? "Seeking…" : "Seek counsel"}
-            </button>
-          </div>
-
+          <p className={styles.note}>
+            Your question goes to an AI service. Leave out identifying details.
+          </p>
+          {status !== "loading" && !exchanges.length && (
+            <div className={styles.suggestions}>
+              <small>Questions to start with</small>
+              {SUGGESTIONS.map((s) => (
+                <button
+                  type="button"
+                  key={s}
+                  onClick={() => {
+                    setQuery(s);
+                    input.current?.focus();
+                  }}
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          )}
           {status === "loading" && (
-            <div className="mt-6 flex flex-col items-center justify-center p-6 rounded-xl border border-border/40 bg-card/30 backdrop-blur-sm transition-all duration-300">
-              {/* Animated Thinking Orb switching state dynamically based on active stage */}
-              <div className="relative flex items-center justify-center mb-4">
-                <ThinkingOrb state={STAGES[activeStage].orbState} />
+            <div className={styles.loading} role="status">
+              <div aria-hidden="true">
+                <ThinkingOrb state="searching" />
               </div>
-
-              <div className={styles.stages} aria-live="polite">
-                {STAGES.map((stage, i) => (
-                  <div
-                    key={stage.label}
-                    className={`${styles.stage} ${
-                      i === activeStage ? styles.active : ""
-                    } ${i < activeStage ? styles.done : ""}`}
-                  >
-                    <span className={styles.stageDot} />
-                    {stage.label}
-                  </div>
-                ))}
-              </div>
+              Finding passages and preparing your reflection…
+            </div>
+          )}
+          {status === "error" && (
+            <div className={styles.error} role="alert">
+              <p>{errorMessage}</p>
+              <button disabled={!canSubmit} type="submit">
+                Try again
+              </button>
             </div>
           )}
         </form>
-
-        {status === "error" && errorMessage && (
-          <div className={styles.error} role="alert">
-            <p className={styles.errorTitle}>No grounded response available</p>
-            <p className={styles.errorBody}>{errorMessage}</p>
-            <button className={styles.retry} onClick={handleRetry}>
-              Try again
-            </button>
-          </div>
-        )}
-
-        {exchanges.length > 0 && (
-          <div className={styles.exchanges}>
-            {exchanges.map((exchange) => (
-              <ExchangeView key={exchange.id} exchange={exchange} />
-            ))}
-          </div>
-        )}
-      </div>
-    </div>
+        <div className={styles.answers} tabIndex={-1} ref={answers}>
+          {exchanges.map((exchange) => (
+            <ExchangeView key={exchange.id} exchange={exchange} />
+          ))}
+        </div>
+      </section>
+    </Frame>
   );
 }
 
 function ExchangeView({ exchange }: { exchange: AdviceExchange }) {
   return (
-    <div className={styles.exchange}>
-      <p className={styles.question}>{exchange.query}</p>
+    <article className={styles.exchange}>
+      <small>Your question</small>
+      <h2 className={styles.question}>{exchange.query}</h2>
       <div className={styles.adviceCard}>
         <p className={styles.adviceText}>{exchange.response.advice}</p>
       </div>
 
       <p className={styles.citationsHeading}>
-        Grounded in {exchange.response.citations.length}{" "}
+        Explore {exchange.response.citations.length}{" "}
         {exchange.response.citations.length === 1 ? "reference" : "references"}
       </p>
 
@@ -238,7 +191,7 @@ function ExchangeView({ exchange }: { exchange: AdviceExchange }) {
           ))}
         </div>
       )}
-    </div>
+    </article>
   );
 }
 
@@ -251,8 +204,10 @@ function CitationRow({ citation }: { citation: ScriptureCitation }) {
     <details className={styles.citation}>
       <summary className={styles.citationSummary}>
         <span className={styles.citationRef}>{ref}</span>
-        <span className={styles.citationTranslation}>{citation.translation}</span>
-        <span className={styles.verifiedTag}>Verified</span>
+        <span className={styles.citationTranslation}>
+          {citation.translation}
+        </span>
+        <span className={styles.verifiedTag}>Read</span>
       </summary>
       <p className={styles.citationText}>{citation.text}</p>
     </details>
