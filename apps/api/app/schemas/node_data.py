@@ -34,6 +34,7 @@ class Granularity(StrEnum):
 
 
 class BeingData(BaseModel):
+    slug: str | None = None
     node_type: Literal["being"] = "being"
 
     name: str = Field(..., min_length=1, max_length=150)
@@ -59,6 +60,7 @@ class BeingData(BaseModel):
 
 
 class StorySlotData(BaseModel):
+    reflection: str | None = None
     node_type: Literal["story_slot"] = "story_slot"
 
     title: str = Field(..., min_length=1, max_length=200)
