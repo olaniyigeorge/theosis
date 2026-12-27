@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 import withPWA from "next-pwa";
 
-const nextConfig: NextConfig = {
-};
+const nextConfig: NextConfig = { devIndicators: false };
 
 const pwaConfig = withPWA({
   dest: "public",
@@ -11,4 +10,4 @@ const pwaConfig = withPWA({
   disable: process.env.NODE_ENV === "development",
 });
 
-export default pwaConfig(nextConfig as any);
+export default pwaConfig(nextConfig as Parameters<typeof pwaConfig>[0]);
