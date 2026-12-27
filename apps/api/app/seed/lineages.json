@@ -1,0 +1,237 @@
+{
+  "GEN35-23-24-25-26": [
+    {
+      "parent": "jacob",
+      "child": "reuben",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "leah",
+      "child": "reuben",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "jacob",
+      "child": "simeon",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "leah",
+      "child": "simeon",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "jacob",
+      "child": "levi",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "leah",
+      "child": "levi",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "jacob",
+      "child": "issachar",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "leah",
+      "child": "issachar",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "jacob",
+      "child": "zebulun",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "leah",
+      "child": "zebulun",
+      "ref": "Genesis 35:22-23"
+    },
+    {
+      "parent": "jacob",
+      "child": "benjamin",
+      "ref": "Genesis 35:22-24"
+    },
+    {
+      "parent": "rachel",
+      "child": "benjamin",
+      "ref": "Genesis 35:22-24"
+    },
+    {
+      "parent": "jacob",
+      "child": "dan",
+      "ref": "Genesis 35:22-25"
+    },
+    {
+      "parent": "bilhah",
+      "child": "dan",
+      "ref": "Genesis 35:22-25"
+    },
+    {
+      "parent": "jacob",
+      "child": "naphtali",
+      "ref": "Genesis 35:22-25"
+    },
+    {
+      "parent": "bilhah",
+      "child": "naphtali",
+      "ref": "Genesis 35:22-25"
+    },
+    {
+      "parent": "jacob",
+      "child": "gad",
+      "ref": "Genesis 35:22-26"
+    },
+    {
+      "parent": "zilpah",
+      "child": "gad",
+      "ref": "Genesis 35:22-26"
+    },
+    {
+      "parent": "jacob",
+      "child": "asher",
+      "ref": "Genesis 35:22-26"
+    },
+    {
+      "parent": "zilpah",
+      "child": "asher",
+      "ref": "Genesis 35:22-26"
+    }
+  ],
+  "GEN46-11": [
+    {
+      "parent": "levi",
+      "child": "gershon",
+      "ref": "Genesis 46:11"
+    },
+    {
+      "parent": "levi",
+      "child": "kohath",
+      "ref": "Genesis 46:11"
+    },
+    {
+      "parent": "levi",
+      "child": "merari",
+      "ref": "Genesis 46:11"
+    }
+  ],
+  "GEN46-12": [
+    {
+      "parent": "judah",
+      "child": "er",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "judah",
+      "child": "onan",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "judah",
+      "child": "shelah",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "judah",
+      "child": "pharez",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "judah",
+      "child": "zarah",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "pharez",
+      "child": "hezron",
+      "ref": "Genesis 46:12"
+    },
+    {
+      "parent": "pharez",
+      "child": "hamul",
+      "ref": "Genesis 46:12"
+    }
+  ],
+  "GEN46-20": [
+    {
+      "parent": "joseph",
+      "child": "manasseh",
+      "ref": "Genesis 46:20"
+    },
+    {
+      "parent": "asenath",
+      "child": "manasseh",
+      "ref": "Genesis 46:20"
+    },
+    {
+      "parent": "joseph",
+      "child": "ephraim",
+      "ref": "Genesis 46:20"
+    },
+    {
+      "parent": "asenath",
+      "child": "ephraim",
+      "ref": "Genesis 46:20"
+    }
+  ],
+  "GEN36-11-12-13": [
+    {
+      "parent": "eliphaz",
+      "child": "teman",
+      "ref": "Genesis 36:11"
+    },
+    {
+      "parent": "eliphaz",
+      "child": "omar",
+      "ref": "Genesis 36:11"
+    },
+    {
+      "parent": "eliphaz",
+      "child": "zepho",
+      "ref": "Genesis 36:11"
+    },
+    {
+      "parent": "eliphaz",
+      "child": "gatam",
+      "ref": "Genesis 36:11"
+    },
+    {
+      "parent": "eliphaz",
+      "child": "kenaz",
+      "ref": "Genesis 36:11"
+    },
+    {
+      "parent": "eliphaz",
+      "child": "amalek",
+      "ref": "Genesis 36:12"
+    },
+    {
+      "parent": "timna",
+      "child": "amalek",
+      "ref": "Genesis 36:12"
+    },
+    {
+      "parent": "reuel",
+      "child": "nahath",
+      "ref": "Genesis 36:13"
+    },
+    {
+      "parent": "reuel",
+      "child": "zerah",
+      "ref": "Genesis 36:13"
+    },
+    {
+      "parent": "reuel",
+      "child": "shammah",
+      "ref": "Genesis 36:13"
+    },
+    {
+      "parent": "reuel",
+      "child": "mizzah",
+      "ref": "Genesis 36:13"
+    }
+  ]
+}
