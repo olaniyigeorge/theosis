@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-const BACKEND_URL = process.env.BACKEND_URL || "http://localhost:8000";
+const BACKEND_URL = (process.env.BACKEND_URL || "http://localhost:8000").replace(/\/(ai\/?)?$/, "");
 
 export async function POST(request: Request) {
   try {
@@ -13,7 +13,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const res = await fetch(`${BACKEND_URL}/advice`, {
+    const res = await fetch(`${BACKEND_URL}/ai/advice`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     }
 
     return NextResponse.json(data);
-  } catch (error) {
+  } catch {
     return NextResponse.json(
       { detail: "Could not reach the server. Please try again later." },
       { status: 502 }
