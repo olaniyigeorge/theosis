@@ -1,0 +1,375 @@
+{
+  "people": {
+    "joseph": {
+      "name": "Joseph",
+      "episodes": [
+        [
+          "Sold by his brothers",
+          "37:18-36",
+          "Joseph’s brothers strip him of his robe and sell him to traders. He is taken far from home to Egypt.",
+          "What changed when someone close to you broke your trust?",
+          "Betrayal",
+          "Rejection",
+          "Conflict"
+        ],
+        [
+          "An unjust sentence",
+          "39:7-23",
+          "After Joseph refuses his master’s wife, she accuses him of assault. In prison, Joseph is entrusted with the care of other prisoners.",
+          "What remains within your power when others misrepresent you?",
+          "Injustice",
+          "Testing"
+        ],
+        [
+          "Forgotten in prison",
+          "40:9-23",
+          "Joseph helps the cupbearer understand his dream and asks him to remember him. The cupbearer returns to his post and forgets Joseph.",
+          "Whose help have you been counting on?",
+          "Waiting",
+          "Rejection"
+        ],
+        [
+          "A nation to feed",
+          "41:25-49",
+          "Joseph interprets Pharaoh’s dreams and proposes storing grain. Pharaoh puts him in charge of preparing Egypt for famine.",
+          "What could you set aside today to help someone tomorrow?",
+          "Responsibility",
+          "Calling"
+        ],
+        [
+          "Making peace",
+          "50:15-21",
+          "After Jacob’s death, Joseph’s brothers fear revenge. Joseph acknowledges the harm they intended and promises to provide for their families.",
+          "What might kindness look like while telling the truth about harm?",
+          "Reconciliation",
+          "Betrayal"
+        ]
+      ]
+    },
+    "abraham": {
+      "name": "Abraham",
+      "episodes": [
+        [
+          "Leaving home",
+          "12:1-9",
+          "God calls Abram to leave his country. He travels with Sarai and Lot toward Canaan.",
+          "What familiar thing would be hardest to leave behind?",
+          "Calling"
+        ],
+        [
+          "Counting stars",
+          "15:1-6",
+          "Still without a child, Abram asks about his heir. God draws him outside to look at the stars and repeats his promise.",
+          "What question have you been holding back in prayer?",
+          "Waiting",
+          "Doubt",
+          "Longing"
+        ],
+        [
+          "On the mountain",
+          "22:1-14",
+          "Genesis describes a test of Abraham. A messenger stops him from harming Isaac, and a ram is offered instead.",
+          "Where does the story turn, and what does Abraham see then?",
+          "Testing"
+        ]
+      ]
+    },
+    "sarah": {
+      "name": "Sarah",
+      "episodes": [
+        [
+          "Laughter at the tent",
+          "18:9-15",
+          "Sarah hears that she will have a son in her old age. She laughs to herself, then denies it out of fear.",
+          "What hope feels too unlikely to voice?",
+          "Doubt",
+          "Longing",
+          "Waiting"
+        ],
+        [
+          "Laughter shared",
+          "21:1-7",
+          "Sarah gives birth to Isaac and imagines others laughing with her at this unexpected joy.",
+          "Who could share a moment of joy with you?",
+          "Waiting",
+          "Longing"
+        ]
+      ]
+    },
+    "isaac": {
+      "name": "Isaac",
+      "episodes": [
+        [
+          "After his mother’s death",
+          "24:62-67",
+          "Isaac welcomes Rebekah, marries her and finds comfort after the death of his mother Sarah.",
+          "Where have you found a little comfort in grief?",
+          "Grief"
+        ],
+        [
+          "Room at the wells",
+          "26:17-25",
+          "Herders quarrel with Isaac’s servants over water. Isaac keeps moving until they dig a well no one contests.",
+          "When might stepping away make room for peace?",
+          "Conflict",
+          "Reconciliation"
+        ]
+      ]
+    },
+    "rebekah": {
+      "name": "Rebekah",
+      "episodes": [
+        [
+          "I will go",
+          "24:50-61",
+          "Asked whether she will leave with Abraham’s servant, Rebekah chooses to go and receives her family’s blessing.",
+          "Which decision do you want to make in your own voice?",
+          "Calling"
+        ],
+        [
+          "A struggle within",
+          "25:21-26",
+          "After a long wait for children, Rebekah feels them struggling within her and asks the Lord why.",
+          "What part of this change troubles you?",
+          "Longing",
+          "Waiting",
+          "Conflict"
+        ]
+      ]
+    },
+    "jacob": {
+      "name": "Jacob",
+      "episodes": [
+        [
+          "A night away from home",
+          "28:10-22",
+          "On the road to Haran, Jacob sleeps with a stone at his head. In a dream God promises to be with him.",
+          "What would help you feel less alone in an unfamiliar place?",
+          "Calling",
+          "Rejection"
+        ],
+        [
+          "The wrong bride",
+          "29:18-30",
+          "After seven years of work for Rachel, Jacob discovers that Laban has given him Leah instead. He confronts Laban.",
+          "What agreement was broken?",
+          "Betrayal",
+          "Waiting"
+        ],
+        [
+          "Before meeting Esau",
+          "32:3-12",
+          "Hearing that Esau approaches with four hundred men, Jacob divides his camp and prays for protection.",
+          "What are you afraid will happen in your next conversation?",
+          "Fear",
+          "Reconciliation"
+        ],
+        [
+          "An empty place",
+          "37:31-35",
+          "Shown Joseph’s bloodied robe, Jacob believes his son has died. His family cannot console him.",
+          "What do you wish others understood about your grief?",
+          "Grief"
+        ]
+      ]
+    },
+    "esau": {
+      "name": "Esau",
+      "episodes": [
+        [
+          "A blessing taken",
+          "27:30-41",
+          "Esau learns Jacob has received the blessing he expected. He weeps and begins to plan revenge.",
+          "What hurt lies beneath the anger?",
+          "Conflict",
+          "Betrayal"
+        ],
+        [
+          "An embrace",
+          "33:1-11",
+          "Esau runs to meet Jacob. The brothers embrace and weep after years apart.",
+          "What would a safe first step toward peace look like?",
+          "Reconciliation"
+        ]
+      ]
+    },
+    "leah": {
+      "name": "Leah",
+      "episodes": [
+        [
+          "Seen in rejection",
+          "29:30-35",
+          "Jacob loves Rachel more. Leah names her sons in words that express her longing for love and, with Judah, praise for God.",
+          "Whose approval have you been waiting for?",
+          "Rejection",
+          "Longing"
+        ],
+        [
+          "A sister’s bargain",
+          "30:14-17",
+          "When Rachel asks for mandrakes, Leah speaks openly about the cost of their rivalry.",
+          "What longing is difficult to express without comparison?",
+          "Conflict"
+        ]
+      ]
+    },
+    "rachel": {
+      "name": "Rachel",
+      "episodes": [
+        [
+          "Watching her sister",
+          "30:1-8",
+          "Rachel envies Leah because she has no children. Her distress spills into an argument with Jacob.",
+          "How does seeing someone else receive what you want affect you?",
+          "Longing",
+          "Conflict",
+          "Waiting"
+        ],
+        [
+          "Joseph is born",
+          "30:22-24",
+          "God listens to Rachel. She gives birth to Joseph and speaks of her shame being lifted.",
+          "What shame have you carried in silence?",
+          "Waiting",
+          "Longing"
+        ]
+      ]
+    },
+    "judah": {
+      "name": "Judah",
+      "episodes": [
+        [
+          "A brother for silver",
+          "37:23-28",
+          "Judah proposes selling Joseph instead of killing him. His brothers agree.",
+          "When have you gone along with harm for your own benefit?",
+          "Conflict"
+        ],
+        [
+          "Owning his wrong",
+          "38:24-26",
+          "Faced with evidence from Tamar, Judah acknowledges that he failed to keep his word to her.",
+          "What would taking responsibility sound like in your own words?",
+          "Regret"
+        ],
+        [
+          "In Benjamin’s place",
+          "44:18-34",
+          "Judah asks to remain as a slave in Benjamin’s place so his father will be spared another loss.",
+          "What could you do differently now that you have another chance?",
+          "Responsibility",
+          "Regret"
+        ]
+      ]
+    }
+  },
+  "families": [
+    {
+      "couple": [
+        "abraham",
+        "sarah"
+      ],
+      "marriage": "17:15-19",
+      "children": [
+        [
+          "isaac",
+          "21:1-5"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "isaac",
+        "rebekah"
+      ],
+      "marriage": "24:67",
+      "children": [
+        [
+          "esau",
+          "25:19-26"
+        ],
+        [
+          "jacob",
+          "25:19-26"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "jacob",
+        "leah"
+      ],
+      "marriage": "29:21-28",
+      "children": [
+        [
+          "judah",
+          "29:30-35"
+        ],
+        [
+          "dinah",
+          "46:15"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "jacob",
+        "rachel"
+      ],
+      "marriage": "29:28-30",
+      "children": [
+        [
+          "joseph",
+          "30:22-24"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "esau",
+        "adah"
+      ],
+      "marriage": "36:2-5",
+      "children": [
+        [
+          "eliphaz",
+          "36:10"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "esau",
+        "bashemath"
+      ],
+      "marriage": "36:2-5",
+      "children": [
+        [
+          "reuel",
+          "36:10"
+        ]
+      ]
+    },
+    {
+      "couple": [
+        "esau",
+        "aholibamah"
+      ],
+      "marriage": "36:2-5",
+      "children": [
+        [
+          "jeush",
+          "36:14"
+        ],
+        [
+          "jaalam",
+          "36:14"
+        ],
+        [
+          "korah-esau",
+          "36:14"
+        ]
+      ]
+    }
+  ]
+}
