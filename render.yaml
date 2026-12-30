@@ -2,6 +2,7 @@ services:
   - type: web
     name: theosis-api
     env: python
+    healthCheckPath: /ready
     rootDir: apps/api
     envVars:
       - key: PYTHON_VERSION

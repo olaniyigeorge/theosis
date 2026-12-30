@@ -1,7 +1,10 @@
 from functools import lru_cache
-from app.config import settings
-from .openai_provider import OpenAIEmbeddingProvider
+
+from config import settings
+
 from .gemini_provider import GeminiEmbeddingProvider
+from .openai_provider import OpenAIEmbeddingProvider
+
 
 @lru_cache
 def get_embedding_provider():

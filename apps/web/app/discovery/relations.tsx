@@ -4,7 +4,7 @@ import { generations, type Catalog } from "./lineage";
 
 export function Relations({ id, data }: { id: string; data: Catalog }) {
   const { people, links } = data;
-  const { parents, spouses, levels } = generations(id, links);
+  const { ancestors, spouses, levels } = generations(id, links);
   function leaf(key: string, ref: string) {
     return (
       <div key={key}>
@@ -17,14 +17,32 @@ export function Relations({ id, data }: { id: string; data: Catalog }) {
       </div>
     );
   }
+  function branches(rows: typeof levels, upward: boolean) {
+    const through = upward ? "target" : "source";
+    const relative = upward ? "source" : "target";
+    const labels = upward
+      ? ["Parents", "Grandparents", "Great-grandparents"]
+      : ["Children", "Grandchildren", "Great-grandchildren"];
+    return rows.map((level, index) => (
+      <section key={labels[index]}>
+        <small>{labels[index]}</small>
+        {Array.from(new Set(level.map((e) => e[through]))).map((via) => (
+          <div className="house" key={via}>
+            {index > 0 && (
+              <Link href={"/graph?focus=" + via}>Through {people[via].name}</Link>
+            )}
+            <div className="kin">
+              {level.filter((e) => e[through] === via)
+                .map((e) => leaf(e[relative], e.ref))}
+            </div>
+          </div>
+        ))}
+      </section>
+    ));
+  }
   return (
     <div className="family">
-      {!!parents.length && (
-        <section>
-          <small>Parents</small>
-          <div className="kin">{parents.map((e) => leaf(e.source, e.ref))}</div>
-        </section>
-      )}
+      {branches(ancestors, true).reverse()}
       <section>
         <Link className="pill primary" href={"/being/" + id}>
           {people[id].name} · Profile
@@ -40,27 +58,7 @@ export function Relations({ id, data }: { id: string; data: Catalog }) {
           </>
         )}
       </section>
-      {levels.map((level, index) => (
-        <section key={index}>
-          <small>
-            {["Children", "Grandchildren", "Great-grandchildren"][index]}
-          </small>
-          {Array.from(new Set(level.map((e) => e.source))).map((parent) => (
-            <div className="house" key={parent}>
-              {index > 0 && (
-                <Link href={"/graph?focus=" + parent}>
-                  Through {people[parent].name}
-                </Link>
-              )}
-              <div className="kin">
-                {level
-                  .filter((e) => e.source === parent)
-                  .map((e) => leaf(e.target, e.ref))}
-              </div>
-            </div>
-          ))}
-        </section>
-      ))}
+      {branches(levels, false)}
       {levels.length < 3 && (
         <p>Further descendants haven’t been recorded here yet.</p>
       )}

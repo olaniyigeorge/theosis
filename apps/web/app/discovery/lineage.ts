@@ -12,17 +12,25 @@ export function generations(id: string, links: Relationship[]) {
   const spouses = links.filter(
     (e) => e.kind === "spouse_of" && (e.source === id || e.target === id),
   );
-  const seen = new Set([id, ...parents.map((e) => e.source)]);
-  let frontier = new Set([id]);
-  const levels: Relationship[][] = [];
-  for (let depth = 0; depth < 3; depth++) {
-    const children = ancestry.filter(
-      (e) => frontier.has(e.source) && !seen.has(e.target),
-    );
-    if (!children.length) break;
-    levels.push(children);
-    frontier = new Set(children.map((e) => e.target));
-    frontier.forEach((child) => seen.add(child));
+  function walk(from: "source" | "target", to: "source" | "target") {
+    const seen = new Set([id]);
+    let frontier = new Set([id]);
+    const levels: Relationship[][] = [];
+    for (let depth = 0; depth < 3; depth++) {
+      const next = ancestry.filter(
+        (edge) => frontier.has(edge[from]) && !seen.has(edge[to]),
+      );
+      if (!next.length) break;
+      levels.push(next);
+      frontier = new Set(next.map((edge) => edge[to]));
+      frontier.forEach((relative) => seen.add(relative));
+    }
+    return levels;
   }
-  return { parents, spouses, levels };
+  return {
+    parents,
+    spouses,
+    ancestors: walk("target", "source"),
+    levels: walk("source", "target"),
+  };
 }

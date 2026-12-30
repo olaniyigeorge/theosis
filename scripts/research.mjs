@@ -163,25 +163,31 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     new URL("../apps/api/app/seed/lineages.json", import.meta.url),
   );
   const before = readFileSync(path, "utf8");
-  const next = update(
-    JSON.parse(before),
-    (source) => {
-      const url =
-        "https://bible-api.com/data/kjv/" +
-        source.slice(0, 3) +
-        "/" +
-        source.slice(3);
-      console.log("Checking", url);
-      return JSON.parse(
-        execFileSync(
-          "curl",
-          ["-fsS", "--retry", "2", "--max-time", "30", url],
-          { encoding: "utf8" },
-        ),
-      );
-    },
-    Math.floor(Date.now() / 7200000),
-  );
+  const chapters = new Map();
+  function fetchChapter(source) {
+    if (chapters.has(source)) return chapters.get(source);
+    const url =
+      "https://bible-api.com/data/kjv/" +
+      source.slice(0, 3) +
+      "/" +
+      source.slice(3);
+    console.log("Checking", url);
+    const data = JSON.parse(
+      execFileSync(
+        "curl",
+        ["-fsS", "--retry", "2", "--max-time", "30", url],
+        { encoding: "utf8" },
+      ),
+    );
+    chapters.set(source, data);
+    return data;
+  }
+  let next = JSON.parse(before);
+  const missing = plan.filter((b) => !Object.hasOwn(next, b.join("-")));
+  const count = process.argv.includes("--all") ? missing.length : 1;
+  for (let i = 0; i < count; i++) {
+    next = update(next, fetchChapter, Math.floor(Date.now() / 7200000));
+  }
   const after = JSON.stringify(next, null, 2) + "\n";
   if (after !== before) {
     const tmp = path + "." + process.pid + ".tmp";

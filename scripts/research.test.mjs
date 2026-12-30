@@ -83,3 +83,15 @@ test("Isaac shows both branches through three levels without crossing into a fou
     false,
   );
 });
+
+test("Moses can trace three cited generations and continue from Levi", () => {
+  const links = Object.values(catalog).flat().map(({parent, child, ref}) => ({
+    source: parent, target: child, kind: "parent_of", ref,
+  }));
+  const { ancestors } = generations("moses", links);
+  assert.deepEqual(ancestors.map(level => level.map(e => e.source).sort()), [
+    ["amram", "jochebed"], ["kohath"], ["levi"],
+  ]);
+  assert.equal(ancestors[2][0].ref, "Genesis 46:11");
+  assert.ok(generations("levi", links).parents.some(e => e.source === "jacob"));
+});

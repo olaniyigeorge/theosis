@@ -1,8 +1,9 @@
+import asyncio
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
 import sqlalchemy
@@ -95,6 +96,20 @@ async def home(request: Request):
 @app.get("/health")
 async def health():
     return {"status": "ok"}
+
+
+@app.get("/ready")
+async def ready(request: Request):
+    try:
+        async with asyncio.timeout(4):
+            async with db_manager.get_session() as session:
+                await session.execute(sqlalchemy.text("SELECT 1 FROM nodes LIMIT 1"))
+            if not await request.app.state.redis.ping():
+                raise RuntimeError("Redis ping failed")
+    except Exception as exc:
+        logger.warning("Readiness failed (%s)", type(exc).__name__)
+        return JSONResponse({"status": "unavailable"}, status_code=503)
+    return {"status": "ready"}
 
 
 if __name__ == "__main__":

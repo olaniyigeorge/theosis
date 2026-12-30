@@ -24,7 +24,7 @@ class RedisManager:
     ) -> redis.Redis:
         self.client = redis.from_url(url, decode_responses=decode_responses)
         await self.client.ping()
-        logger.info("Redis connected (%s)", url)
+        logger.info("Redis connected")
         return self.client
 
     async def close(self) -> None:

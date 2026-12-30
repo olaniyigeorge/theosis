@@ -233,5 +233,801 @@
       "child": "mizzah",
       "ref": "Genesis 36:13"
     }
+  ],
+  "GEN46-21": [
+    {
+      "parent": "benjamin",
+      "child": "belah",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "becher",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "ashbel",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "gera",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "naaman",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "ehi",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "rosh",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "muppim",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "huppim",
+      "ref": "Genesis 46:21"
+    },
+    {
+      "parent": "benjamin",
+      "child": "ard",
+      "ref": "Genesis 46:21"
+    }
+  ],
+  "GEN46-9": [
+    {
+      "parent": "reuben",
+      "child": "hanoch",
+      "ref": "Genesis 46:9"
+    },
+    {
+      "parent": "reuben",
+      "child": "phallu",
+      "ref": "Genesis 46:9"
+    },
+    {
+      "parent": "reuben",
+      "child": "hezron-reuben",
+      "ref": "Genesis 46:9"
+    },
+    {
+      "parent": "reuben",
+      "child": "carmi",
+      "ref": "Genesis 46:9"
+    }
+  ],
+  "GEN46-10": [
+    {
+      "parent": "simeon",
+      "child": "jemuel",
+      "ref": "Genesis 46:10"
+    },
+    {
+      "parent": "simeon",
+      "child": "jamin",
+      "ref": "Genesis 46:10"
+    },
+    {
+      "parent": "simeon",
+      "child": "ohad",
+      "ref": "Genesis 46:10"
+    },
+    {
+      "parent": "simeon",
+      "child": "jachin",
+      "ref": "Genesis 46:10"
+    },
+    {
+      "parent": "simeon",
+      "child": "zohar",
+      "ref": "Genesis 46:10"
+    },
+    {
+      "parent": "simeon",
+      "child": "shaul",
+      "ref": "Genesis 46:10"
+    }
+  ],
+  "GEN46-13": [
+    {
+      "parent": "issachar",
+      "child": "tola",
+      "ref": "Genesis 46:13"
+    },
+    {
+      "parent": "issachar",
+      "child": "phuvah",
+      "ref": "Genesis 46:13"
+    },
+    {
+      "parent": "issachar",
+      "child": "job-issachar",
+      "ref": "Genesis 46:13"
+    },
+    {
+      "parent": "issachar",
+      "child": "shimron",
+      "ref": "Genesis 46:13"
+    }
+  ],
+  "GEN46-14": [
+    {
+      "parent": "zebulun",
+      "child": "sered",
+      "ref": "Genesis 46:14"
+    },
+    {
+      "parent": "zebulun",
+      "child": "elon",
+      "ref": "Genesis 46:14"
+    },
+    {
+      "parent": "zebulun",
+      "child": "jahleel",
+      "ref": "Genesis 46:14"
+    }
+  ],
+  "GEN46-16": [
+    {
+      "parent": "gad",
+      "child": "ziphion",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "haggi",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "shuni",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "ezbon",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "eri",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "arodi",
+      "ref": "Genesis 46:16"
+    },
+    {
+      "parent": "gad",
+      "child": "areli",
+      "ref": "Genesis 46:16"
+    }
+  ],
+  "GEN46-17": [
+    {
+      "parent": "asher",
+      "child": "jimnah",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "asher",
+      "child": "ishuah",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "asher",
+      "child": "isui",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "asher",
+      "child": "beriah",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "asher",
+      "child": "serah",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "beriah",
+      "child": "heber",
+      "ref": "Genesis 46:17"
+    },
+    {
+      "parent": "beriah",
+      "child": "malchiel",
+      "ref": "Genesis 46:17"
+    }
+  ],
+  "GEN46-23": [
+    {
+      "parent": "dan",
+      "child": "hushim",
+      "ref": "Genesis 46:23"
+    }
+  ],
+  "GEN46-24": [
+    {
+      "parent": "naphtali",
+      "child": "jahzeel",
+      "ref": "Genesis 46:24"
+    },
+    {
+      "parent": "naphtali",
+      "child": "guni",
+      "ref": "Genesis 46:24"
+    },
+    {
+      "parent": "naphtali",
+      "child": "jezer",
+      "ref": "Genesis 46:24"
+    },
+    {
+      "parent": "naphtali",
+      "child": "shillem",
+      "ref": "Genesis 46:24"
+    }
+  ],
+  "EXO6-17": [
+    {
+      "parent": "gershon",
+      "child": "libni",
+      "ref": "Exodus 6:17"
+    },
+    {
+      "parent": "gershon",
+      "child": "shimi",
+      "ref": "Exodus 6:17"
+    }
+  ],
+  "EXO6-18": [
+    {
+      "parent": "kohath",
+      "child": "amram",
+      "ref": "Exodus 6:18"
+    },
+    {
+      "parent": "kohath",
+      "child": "izhar",
+      "ref": "Exodus 6:18"
+    },
+    {
+      "parent": "kohath",
+      "child": "hebron",
+      "ref": "Exodus 6:18"
+    },
+    {
+      "parent": "kohath",
+      "child": "uzziel",
+      "ref": "Exodus 6:18"
+    }
+  ],
+  "EXO6-19": [
+    {
+      "parent": "merari",
+      "child": "mahali",
+      "ref": "Exodus 6:19"
+    },
+    {
+      "parent": "merari",
+      "child": "mushi",
+      "ref": "Exodus 6:19"
+    }
+  ],
+  "EXO6-20": [
+    {
+      "parent": "amram",
+      "child": "aaron",
+      "ref": "Exodus 6:20"
+    },
+    {
+      "parent": "jochebed",
+      "child": "aaron",
+      "ref": "Exodus 6:20"
+    },
+    {
+      "parent": "amram",
+      "child": "moses",
+      "ref": "Exodus 6:20"
+    },
+    {
+      "parent": "jochebed",
+      "child": "moses",
+      "ref": "Exodus 6:20"
+    }
+  ],
+  "EXO6-21": [
+    {
+      "parent": "izhar",
+      "child": "korah",
+      "ref": "Exodus 6:21"
+    },
+    {
+      "parent": "izhar",
+      "child": "nepheg",
+      "ref": "Exodus 6:21"
+    },
+    {
+      "parent": "izhar",
+      "child": "zichri",
+      "ref": "Exodus 6:21"
+    }
+  ],
+  "EXO6-22": [
+    {
+      "parent": "uzziel",
+      "child": "mishael",
+      "ref": "Exodus 6:22"
+    },
+    {
+      "parent": "uzziel",
+      "child": "elzaphan",
+      "ref": "Exodus 6:22"
+    },
+    {
+      "parent": "uzziel",
+      "child": "zithri",
+      "ref": "Exodus 6:22"
+    }
+  ],
+  "EXO6-23": [
+    {
+      "parent": "aaron",
+      "child": "nadab",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "elisheba",
+      "child": "nadab",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "aaron",
+      "child": "abihu",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "elisheba",
+      "child": "abihu",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "aaron",
+      "child": "eleazar",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "elisheba",
+      "child": "eleazar",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "aaron",
+      "child": "ithamar",
+      "ref": "Exodus 6:23"
+    },
+    {
+      "parent": "elisheba",
+      "child": "ithamar",
+      "ref": "Exodus 6:23"
+    }
+  ],
+  "EXO6-24": [
+    {
+      "parent": "korah",
+      "child": "assir",
+      "ref": "Exodus 6:24"
+    },
+    {
+      "parent": "korah",
+      "child": "elkanah",
+      "ref": "Exodus 6:24"
+    },
+    {
+      "parent": "korah",
+      "child": "abiasaph",
+      "ref": "Exodus 6:24"
+    }
+  ],
+  "RUT4-19": [
+    {
+      "parent": "hezron",
+      "child": "ram",
+      "ref": "Ruth 4:19"
+    },
+    {
+      "parent": "ram",
+      "child": "amminadab",
+      "ref": "Ruth 4:19"
+    }
+  ],
+  "RUT4-20": [
+    {
+      "parent": "amminadab",
+      "child": "nahshon",
+      "ref": "Ruth 4:20"
+    },
+    {
+      "parent": "nahshon",
+      "child": "salmon",
+      "ref": "Ruth 4:20"
+    }
+  ],
+  "RUT4-21": [
+    {
+      "parent": "salmon",
+      "child": "boaz",
+      "ref": "Ruth 4:21"
+    },
+    {
+      "parent": "boaz",
+      "child": "obed",
+      "ref": "Ruth 4:21"
+    }
+  ],
+  "RUT4-22": [
+    {
+      "parent": "obed",
+      "child": "jesse",
+      "ref": "Ruth 4:22"
+    },
+    {
+      "parent": "jesse",
+      "child": "david",
+      "ref": "Ruth 4:22"
+    }
+  ],
+  "GEN11-26": [
+    {
+      "parent": "terah",
+      "child": "abraham",
+      "ref": "Genesis 11:26"
+    },
+    {
+      "parent": "terah",
+      "child": "nahor-terah",
+      "ref": "Genesis 11:26"
+    },
+    {
+      "parent": "terah",
+      "child": "haran",
+      "ref": "Genesis 11:26"
+    }
+  ],
+  "GEN11-24": [
+    {
+      "parent": "nahor",
+      "child": "terah",
+      "ref": "Genesis 11:24"
+    }
+  ],
+  "GEN11-22": [
+    {
+      "parent": "serug",
+      "child": "nahor",
+      "ref": "Genesis 11:22"
+    }
+  ],
+  "GEN11-20": [
+    {
+      "parent": "reu",
+      "child": "serug",
+      "ref": "Genesis 11:20"
+    }
+  ],
+  "GEN11-18": [
+    {
+      "parent": "peleg",
+      "child": "reu",
+      "ref": "Genesis 11:18"
+    }
+  ],
+  "GEN11-16": [
+    {
+      "parent": "eber",
+      "child": "peleg",
+      "ref": "Genesis 11:16"
+    }
+  ],
+  "GEN11-14": [
+    {
+      "parent": "salah",
+      "child": "eber",
+      "ref": "Genesis 11:14"
+    }
+  ],
+  "GEN11-12": [
+    {
+      "parent": "arphaxad",
+      "child": "salah",
+      "ref": "Genesis 11:12"
+    }
+  ],
+  "GEN11-10": [
+    {
+      "parent": "shem",
+      "child": "arphaxad",
+      "ref": "Genesis 11:10"
+    }
+  ],
+  "GEN5-32": [
+    {
+      "parent": "noah",
+      "child": "shem",
+      "ref": "Genesis 5:32"
+    },
+    {
+      "parent": "noah",
+      "child": "ham",
+      "ref": "Genesis 5:32"
+    },
+    {
+      "parent": "noah",
+      "child": "japheth",
+      "ref": "Genesis 5:32"
+    }
+  ],
+  "GEN5-28": [
+    {
+      "parent": "lamech",
+      "child": "noah",
+      "ref": "Genesis 5:28-29"
+    }
+  ],
+  "GEN5-25": [
+    {
+      "parent": "methuselah",
+      "child": "lamech",
+      "ref": "Genesis 5:25"
+    }
+  ],
+  "GEN5-21": [
+    {
+      "parent": "enoch",
+      "child": "methuselah",
+      "ref": "Genesis 5:21"
+    }
+  ],
+  "GEN5-18": [
+    {
+      "parent": "jared",
+      "child": "enoch",
+      "ref": "Genesis 5:18"
+    }
+  ],
+  "GEN5-15": [
+    {
+      "parent": "mahalaleel",
+      "child": "jared",
+      "ref": "Genesis 5:15"
+    }
+  ],
+  "GEN5-12": [
+    {
+      "parent": "cainan",
+      "child": "mahalaleel",
+      "ref": "Genesis 5:12"
+    }
+  ],
+  "GEN5-9": [
+    {
+      "parent": "enos",
+      "child": "cainan",
+      "ref": "Genesis 5:9"
+    }
+  ],
+  "GEN5-6": [
+    {
+      "parent": "seth",
+      "child": "enos",
+      "ref": "Genesis 5:6"
+    }
+  ],
+  "GEN5-3": [
+    {
+      "parent": "adam",
+      "child": "seth",
+      "ref": "Genesis 5:3"
+    }
+  ],
+  "GEN10-2": [
+    {
+      "parent": "japheth",
+      "child": "gomer",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "magog",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "madai",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "javan",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "tubal",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "meshech",
+      "ref": "Genesis 10:2"
+    },
+    {
+      "parent": "japheth",
+      "child": "tiras",
+      "ref": "Genesis 10:2"
+    }
+  ],
+  "GEN10-3": [
+    {
+      "parent": "gomer",
+      "child": "ashkenaz",
+      "ref": "Genesis 10:3"
+    },
+    {
+      "parent": "gomer",
+      "child": "riphath",
+      "ref": "Genesis 10:3"
+    },
+    {
+      "parent": "gomer",
+      "child": "togarmah",
+      "ref": "Genesis 10:3"
+    }
+  ],
+  "GEN10-4": [
+    {
+      "parent": "javan",
+      "child": "elishah",
+      "ref": "Genesis 10:4"
+    },
+    {
+      "parent": "javan",
+      "child": "tarshish",
+      "ref": "Genesis 10:4"
+    },
+    {
+      "parent": "javan",
+      "child": "kittim",
+      "ref": "Genesis 10:4"
+    },
+    {
+      "parent": "javan",
+      "child": "dodanim",
+      "ref": "Genesis 10:4"
+    }
+  ],
+  "GEN10-6": [
+    {
+      "parent": "ham",
+      "child": "cush",
+      "ref": "Genesis 10:6"
+    },
+    {
+      "parent": "ham",
+      "child": "mizraim",
+      "ref": "Genesis 10:6"
+    },
+    {
+      "parent": "ham",
+      "child": "phut",
+      "ref": "Genesis 10:6"
+    },
+    {
+      "parent": "ham",
+      "child": "canaan",
+      "ref": "Genesis 10:6"
+    }
+  ],
+  "GEN10-7": [
+    {
+      "parent": "cush",
+      "child": "seba",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "cush",
+      "child": "havilah",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "cush",
+      "child": "sabtah",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "cush",
+      "child": "raamah",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "cush",
+      "child": "sabtechah",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "raamah",
+      "child": "sheba",
+      "ref": "Genesis 10:7"
+    },
+    {
+      "parent": "raamah",
+      "child": "dedan",
+      "ref": "Genesis 10:7"
+    }
+  ],
+  "GEN10-8": [
+    {
+      "parent": "cush",
+      "child": "nimrod",
+      "ref": "Genesis 10:8"
+    }
+  ],
+  "GEN10-22": [
+    {
+      "parent": "shem",
+      "child": "elam",
+      "ref": "Genesis 10:22"
+    },
+    {
+      "parent": "shem",
+      "child": "asshur",
+      "ref": "Genesis 10:22"
+    },
+    {
+      "parent": "shem",
+      "child": "lud",
+      "ref": "Genesis 10:22"
+    },
+    {
+      "parent": "shem",
+      "child": "aram",
+      "ref": "Genesis 10:22"
+    }
+  ],
+  "GEN10-23": [
+    {
+      "parent": "aram",
+      "child": "uz",
+      "ref": "Genesis 10:23"
+    },
+    {
+      "parent": "aram",
+      "child": "hul",
+      "ref": "Genesis 10:23"
+    },
+    {
+      "parent": "aram",
+      "child": "gether",
+      "ref": "Genesis 10:23"
+    },
+    {
+      "parent": "aram",
+      "child": "mash",
+      "ref": "Genesis 10:23"
+    }
   ]
 }

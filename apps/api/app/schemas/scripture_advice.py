@@ -32,9 +32,13 @@ class ScriptureCitation(BaseModel):
     text: str
 
 
+class CitedParagraph(BaseModel):
+    text: str = Field(min_length=1)
+    passage: int = Field(ge=1)
+
+
 class ScriptureAdvice(BaseModel):
-    """Structured output shape for the second (composition) LLM call."""
-    advice: str
+    paragraphs: list[CitedParagraph] = Field(min_length=1, max_length=5)
 
 
 class ScriptureAdviceResponse(BaseModel):
