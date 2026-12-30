@@ -29,6 +29,8 @@ export default function Home({ people }: { people: People }) {
     setResults(discover(value, people));
     requestAnimationFrame(() => heading.current?.focus());
   }
+
+  
   return (
     <Frame active="Discover">
       <section className="intro reveal">
